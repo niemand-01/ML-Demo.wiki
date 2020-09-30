@@ -1,7 +1,26 @@
 
-[TOC]
-
-# 记录一些常见layer的操作
+# 记录一些常见layers
+下面是索引
+  * [core layers](#core-layers)
+    + [Input](#input)
+    + [Dense](#dense)
+    + [Conv2D](#conv2d)
+    + [MaxPooling2D](#maxpooling2d)
+    + [AveragePooling2D](#averagepooling2d)
+    + [LSTM/GRU](#lstm-gru)
+    + [Bidirectional](#bidirectional)
+    + [BatchNormalization](#batchnormalization)
+    + [Dropout](#dropout)
+    + [GaussianNoise](#gaussiannoise)
+    + [Reshape](#reshape)
+    + [Flatten](#flatten)
+    + [Cropping2D](#cropping2d)
+    + [Conv2DTranspose](#conv2dtranspose)
+    + [Concatenate](#concatenate)
+    + [ReLU](#relu)
+    + [SoftMax](#softmax)
+    + [LeakyReLU](#leakyrelu)
+    + [ELU](#elu)
 ## core layers
 ### Input
 ```
@@ -211,5 +230,6 @@ tf.keras.layers.ELU(alpha=1.0, **kwargs)
 ```
 
 for more details pls check : [keras.layers api](https://keras.io/api/layers/)
+
 
 
