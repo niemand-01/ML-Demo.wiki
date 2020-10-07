@@ -3,6 +3,13 @@
 ```
 class myCallBackClass(tf.keras.callbacks.Callback):
   def __init__(self):
+ 
+  def on_train_end(*args,**kwargs):
+
+  def on_epoch_end(*args,**kwargs):
+
+  def on_batch_end(*args,**kwargs):
+  
 ```
 ## ModelCheckpoint
 ```
