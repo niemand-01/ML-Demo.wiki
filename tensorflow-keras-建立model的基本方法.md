@@ -38,3 +38,59 @@ model = MyModel()
 ```
 Model.summary(line_length=None, positions=None, print_fn=None)
 ```
+
+## 编译model
+```
+Model.compile(
+    optimizer="rmsprop",
+    loss=None,
+    metrics=None,
+    loss_weights=None,
+    weighted_metrics=None,
+    run_eagerly=None,
+    steps_per_execution=None,
+    **kwargs
+)
+```
+### 举例：
+```
+model.compile(
+      optimizer = keras.optimizers.Adam(learning_rate=hp_learning_rate),
+      loss = keras.losses.SparseCategoricalCrossentropy(from_logits=True),
+      metrics = ['accuracy']
+  )
+```
+
+## fit model
+```
+Model.fit(
+    x=None,
+    y=None,
+    batch_size=None,
+    epochs=1,
+    verbose=1,
+    callbacks=None,
+    validation_split=0.0,
+    validation_data=None,
+    shuffle=True,
+    class_weight=None,
+    sample_weight=None,
+    initial_epoch=0,
+    steps_per_epoch=None,
+    validation_steps=None,
+    validation_batch_size=None,
+    validation_freq=1,
+    max_queue_size=10,
+    workers=1,
+    use_multiprocessing=False,
+)
+```
+### 举例：
+```
+model.fit(train_images,train_labels,
+          batch_size=10,
+          epochs=epoch_num,
+          callbacks=[update_lr,saveModel,earlyStopping],
+          validation_data=(test_images,test_labels))
+```
+### 常见callbacks见这里
