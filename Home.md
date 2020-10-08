@@ -4,7 +4,7 @@
 # TODOS：
 ## General
   - [ ] skills about data preparation
-  - [ ] data split methods in tf/torch
+  - [x] [data split methods in tf/torch](https://github.com/niemand-01/ML-Demo/wiki/Data-Split-Method-%E6%95%B0%E6%8D%AE%E9%9B%86%E5%88%86%E5%89%B2)
   - [ ] basics Model Template
   - [x] [Hyperparameter Tuning](https://github.com/niemand-01/ML-Demo/wiki/%E5%B8%B8%E8%A7%81hyperparameter-tuning%E7%9A%84%E5%AE%9E%E6%88%98)
 ## pytorch
