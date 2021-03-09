@@ -76,9 +76,9 @@ example = self.output_layer[1].weight.data * self.output_layer[1].bias.data
 ```
 
 ## numpy转换Tensor
-- 所有参入backpropagation的参数都要to_device!!
+- 所有参入backpropagation的参数都要to device!!
 ```
-torch.from_numpy(Y).to_device(self.device)
+torch.from_numpy(Y).to(self.device)
 ```
 
 ## F中的激活函数(在forward中被定义)
@@ -87,7 +87,7 @@ F.relu(layer(X))
 ```
 
 ## nn中的loss
-- loss也要to_device!!
+- loss也要to device!!
 ```
 nn.CrossEntropy().to(self.device)
 ```
