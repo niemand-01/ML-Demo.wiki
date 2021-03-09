@@ -92,8 +92,35 @@ F.relu(layer(X))
 nn.CrossEntropy().to(self.device)
 ```
 
+## torch.no_grad()
+- 一般用在evaluation的过程中，不update gradient
+- 一般不在里面加上backward()，因为不会计算gradient，但如果Tensor在scope外面被定义而且requires_grad=True，那么这个Tensor就可以被update
+- with expression: 这个expression一定是个有__enter__和__Exit__函数的类
+```
+a = torch.tensor(1,requires_grad=True)
+with torch.no_grad():
+  a.backward() #可以计算  
+```
+
 
 # 更多的Tensor操作
+## 新建tensor
+```
+# 最推荐用的
+tensor.tensor(a)
+# 其中可以直接用数组
+tensor.tensor([1,2,3])
+# 也可以用size
+tensor.tensor((2,3)).zero_()
+
+
+tensor.as_tensor(a)
+
+# == tensor.FloatTensor
+tensor.Tensor(a)
+
+tensor.new_tensor(a)
+```
 ## 初始化我们的tensor
 - 填充所有值为1
 ```
